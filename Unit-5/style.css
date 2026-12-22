@@ -1,0 +1,150 @@
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #263445;
+    line-height: 1.6;
+}
+
+.hero {
+    color: white;
+    background: linear-gradient(135deg, #153b63, #287c88);
+    padding: 20px 8% 70px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.brand {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+
+.intro {
+    max-width: 750px;
+    margin: 75px auto 15px;
+    text-align: center;
+}
+
+.intro h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin: 10px 0;
+}
+
+.eyebrow {
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 11px 20px;
+    border: 0;
+    border-radius: 6px;
+    background: #f2c66d;
+    color: #20364d;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.section {
+    max-width: 900px;
+    margin: auto;
+    padding: 48px 25px;
+}
+
+.section h2 {
+    color: #174a78;
+    text-align: center;
+    margin-top: 0;
+}
+
+.shaded {
+    max-width: none;
+    padding-left: max(25px, calc((100% - 850px) / 2));
+    padding-right: max(25px, calc((100% - 850px) / 2));
+    background: #f1f5f9;
+}
+
+.info-box {
+    margin: 15px 0;
+    padding: 16px 20px;
+    background: white;
+    border-left: 4px solid #287c88;
+    border-radius: 5px;
+}
+
+.info-box h3 {
+    margin: 0;
+    color: #205b91;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skill-list span {
+    padding: 10px 16px;
+    color: #174a78;
+    background: #e2eff8;
+    border-radius: 20px;
+}
+
+#contact {
+    text-align: center;
+}
+
+#contact a {
+    color: #174a78;
+}
+
+footer {
+    padding: 18px;
+    color: white;
+    background: #153b63;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+    }
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+    .intro {
+        margin-top: 45px;
+    }
+}
